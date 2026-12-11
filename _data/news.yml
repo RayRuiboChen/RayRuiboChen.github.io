@@ -1,6 +1,9 @@
 # Homepage news feed. Newest first.
 # `date` is free text, so any format works (e.g. "Sep 2026", "Summer 2026").
 # `text` is Markdown, so [label](url) renders as a link.
+- date: "Dec 2026"
+  text: '**SGS** is accepted to **AAAI 2027**.'
+
 - date: "Oct 2026"
   text: "Glad to see that OpenAI's [**textGrain**](https://openai.com/index/eu-text-provenance/) watermark, an improved variant of our proposed [**MCMark**](https://arxiv.org/abs/2502.11268) (ACL 2025), is being deployed in ChatGPT and Codex!"
 

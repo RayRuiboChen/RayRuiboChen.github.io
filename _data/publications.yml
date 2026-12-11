@@ -37,6 +37,14 @@
   selected: true
   links: []
 
+- title: "A General Score-Guided Framework for Language Model Watermark Removal"
+  authors: "Xuehao Cui*, Ruibo Chen*, Georgios Milis, Kaishen Wang, Yihan Wu, Heng Huang"
+  venue: "AAAI"
+  year: "2027"
+  venue_full: "AAAI Conference on Artificial Intelligence (AAAI), 2027"
+  selected: true
+  links: []
+
 - title: "MC<sup>2</sup>Mark: Distortion-Free Multi-Bit Watermarking for Long Messages"
   authors: "Xuehao Cui*, Ruibo Chen*, Yihan Wu, Heng Huang"
   venue: "NeurIPS"
@@ -79,7 +87,7 @@
 
 - title: "ImAgent: A Unified Multimodal Agent Framework for Test-Time Scalable Image Generation"
   authors: "Kaishen Wang*, Ruibo Chen*, Tong Zheng, Heng Huang"
-  venue: "arXiv"
+  venue: "Preprint"
   year: "2025"
   venue_full: "arXiv preprint, 2025"
   preprint: true
@@ -87,28 +95,6 @@
   links:
     - name: "Paper"
       url: "https://arxiv.org/abs/2511.11483"
-
-- title: "Leave No TRACE: Black-box Detection of Copyrighted Dataset Usage in Large Language Models via Watermarking"
-  authors: "Jingqi Zhang*, Ruibo Chen*, Yingqing Yang, Peihua Mai, Heng Huang, Yan Pang"
-  venue: "arXiv"
-  year: "2025"
-  venue_full: "arXiv preprint, 2025"
-  preprint: true
-  selected: false
-  links:
-    - name: "Paper"
-      url: "https://arxiv.org/pdf/2510.02962"
-
-- title: "Model Correlation Detection via Random Selection Probing"
-  authors: "Ruibo Chen, Sheng Zhang, Yihan Wu, Tong Zheng, Peihua Mai, Heng Huang"
-  venue: "arXiv"
-  year: "2025"
-  venue_full: "arXiv preprint, 2025"
-  preprint: true
-  selected: false
-  links:
-    - name: "Paper"
-      url: "https://arxiv.org/pdf/2509.24171"
 
 - title: "Robust Distortion-Free Watermark for Autoregressive Audio Generation Models"
   authors: "Yihan Wu*, Georgios Milis*, Ruibo Chen*, Heng Huang"
